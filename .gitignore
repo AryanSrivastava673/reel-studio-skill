@@ -1,0 +1,20 @@
+# Never commit footage, renders, models or installed tools
+node_modules/
+.venv/
+models/
+public/
+out/
+work/
+config.json
+__pycache__/
+*.log
+*.mp4
+*.mov
+*.mkv
+*.wav
+*.mp3
+*.m4a
+*.jpg
+*.jpeg
+*.png
+*.heic
